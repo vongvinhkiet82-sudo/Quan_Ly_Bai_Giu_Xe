@@ -1,8 +1,3 @@
-/* =====================================================================
-   Database.sql - QuanLyBaiGiuXe (bản đã đồng bộ với code C#)
-   CẢNH BÁO: script này XÓA database cũ rồi tạo lại => mất hết dữ liệu.
-   Đóng ứng dụng C# trước khi chạy. Mở trong tab New Query MỚI rồi bấm Execute 1 lần.
-   ===================================================================== */
 USE master;
 GO
 
@@ -133,6 +128,14 @@ CREATE TABLE dbo.ThanhToanVeThang (
     ThoiDiem    DATETIME NOT NULL CONSTRAINT DF_TTVT_ThoiDiem DEFAULT GETDATE()
 );
 GO
+
+CREATE TABLE dbo.NhatKy (
+    MaNK INT IDENTITY(1,1) PRIMARY KEY,
+    ThoiDiem DATETIME NOT NULL DEFAULT GETDATE(),
+    TenDangNhap VARCHAR(30) NULL,
+    HanhDong NVARCHAR(100) NOT NULL,
+    ChiTiet NVARCHAR(500) NULL);
+GO 
 
 /* ---------- 2. Dữ liệu mẫu ---------- */
 INSERT INTO dbo.TaiKhoan (TenDangNhap, Muoi, MatKhauHash, HoTen, VaiTro, HoatDong) VALUES

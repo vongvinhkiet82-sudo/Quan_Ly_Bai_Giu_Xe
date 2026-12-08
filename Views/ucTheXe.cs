@@ -24,8 +24,9 @@ namespace QuanLyBaiGiuXe.Views
             if (UiHelper.DangThietKe) return;
             UiHelper.CaiDatLuoi(dgvTheXe);
             cboTrangThai.Items.Clear();
-            cboTrangThai.Items.AddRange(new object[] { "Đang trống", "Đang dùng", "Đã mất" });
+            cboTrangThai.Items.AddRange(new object[] { "Sẵn sàng", "Đang dùng", "Đã mất", "Khóa" });
             cboTrangThai.SelectedIndex = 0;
+
             dtpNgayCap.MaxDate = DateTime.Today;
 
             _p = new TheXePresenter(this);

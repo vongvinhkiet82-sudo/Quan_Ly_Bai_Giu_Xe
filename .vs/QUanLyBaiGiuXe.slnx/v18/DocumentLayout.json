@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\dal\\banggiadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|solutionrelative:dal\\banggiadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|c:\\vinhkiet\\nh\u00F3m 7 - quanlybaigiuxe\\views\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|solutionrelative:views\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|c:\\vinhkiet\\nh\u00F3m 7 - quanlybaigiuxe\\views\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|solutionrelative:views\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|c:\\vinhkiet\\nh\u00F3m 7 - quanlybaigiuxe\\bll\\baomat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|solutionrelative:bll\\baomat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|c:\\vinhkiet\\nh\u00F3m 7 - quanlybaigiuxe\\dal\\taikhoandal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|solutionrelative:dal\\taikhoandal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|c:\\vinhkiet\\nh\u00F3m 7 - quanlybaigiuxe\\bll\\taikhoanbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A03224-C977-4811-96AC-CA3334DB9B18}|QuanLyBaiGiuXe.csproj|solutionrelative:bll\\taikhoanbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +35,66 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BangGiaDAL.cs",
-              "DocumentMoniker": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\DAL\\BangGiaDAL.cs",
-              "RelativeDocumentMoniker": "DAL\\BangGiaDAL.cs",
-              "ToolTip": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\DAL\\BangGiaDAL.cs",
-              "RelativeToolTip": "DAL\\BangGiaDAL.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Title": "FrmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\Views\\FrmDangNhap.cs",
+              "RelativeDocumentMoniker": "Views\\FrmDangNhap.cs",
+              "ToolTip": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\Views\\FrmDangNhap.cs [Design]",
+              "RelativeToolTip": "Views\\FrmDangNhap.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T17:26:12.559Z",
+              "WhenOpened": "2026-11-11T02:17:15.679Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDangNhap.cs",
+              "DocumentMoniker": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\Views\\FrmDangNhap.cs",
+              "RelativeDocumentMoniker": "Views\\FrmDangNhap.cs",
+              "ToolTip": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\Views\\FrmDangNhap.cs",
+              "RelativeToolTip": "Views\\FrmDangNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T02:16:44.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaiKhoanBLL.cs",
+              "DocumentMoniker": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\BLL\\TaiKhoanBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\TaiKhoanBLL.cs",
+              "ToolTip": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\BLL\\TaiKhoanBLL.cs",
+              "RelativeToolTip": "BLL\\TaiKhoanBLL.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T01:35:51.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaiKhoanDAL.cs",
+              "DocumentMoniker": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\DAL\\TaiKhoanDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\TaiKhoanDAL.cs",
+              "ToolTip": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\DAL\\TaiKhoanDAL.cs",
+              "RelativeToolTip": "DAL\\TaiKhoanDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T01:32:32.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaoMat.cs",
+              "DocumentMoniker": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\BLL\\BaoMat.cs",
+              "RelativeDocumentMoniker": "BLL\\BaoMat.cs",
+              "ToolTip": "C:\\VINHKIET\\Nh\u00F3m 7 - QuanLyBaiGiuXe\\BLL\\BaoMat.cs",
+              "RelativeToolTip": "BLL\\BaoMat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T01:25:46.151Z",
               "EditorCaption": ""
             }
           ]

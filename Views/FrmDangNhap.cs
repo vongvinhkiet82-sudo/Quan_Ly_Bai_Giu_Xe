@@ -15,6 +15,7 @@ namespace QuanLyBaiGiuXe.Views
         public FrmDangNhap()
         {
             InitializeComponent();
+            txtMatKhau.UseSystemPasswordChar = true;
             AcceptButton = btnDangNhap;                 // Enter = đăng nhập
             CancelButton = btnThoat;                    // Esc = thoát
             btnThoat.DialogResult = DialogResult.Cancel;

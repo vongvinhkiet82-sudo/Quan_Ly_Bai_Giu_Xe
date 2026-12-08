@@ -9,7 +9,7 @@ namespace QuanLyBaiGiuXe.BLL
     public class TheXeBLL
     {
         private readonly TheXeDAL _dal = new TheXeDAL();
-        private static readonly string[] TrangThaiHopLe = { "Đang trống", "Đang dùng", "Đã mất" };
+        private static readonly string[] TrangThaiHopLe = { "Sẵn sàng", "Đang dùng", "Đã mất", "Khóa" };
 
         public List<TheXeDTO> LayTatCa(string tuKhoa) => _dal.LayTatCa(tuKhoa);
 
